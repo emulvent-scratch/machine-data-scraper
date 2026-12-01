@@ -41,6 +41,77 @@ Falls du einen Blick darauf werfen magst: Hier ist eine sachliche Übersicht mit
 
 Bei Interesse sende ich dir gern meinen Einladungslink.
 
+## Adventsaktion Dezember 2026: Erstnachricht und Antwort auf „Ja“
+
+Erstnachricht (VOW-Kontakte):
+
+```
+Hi [Vorname]
+ich hoffe, Du hattest einen schönen ersten Advent 🕯️
+
+Ich hab in letzter Zeit oft an die VOW-Zeit gedacht.
+Ehrlich: Das lief für viele von uns nicht so, wie wir es uns erhofft hatten.
+
+Jetzt gibt es Vow.id.
+Das erste Projekt im VOW ecosystem, das für alle Menschen funktioniert.
+Kein Paket. Kein Invest.
+Man kauft ein, was man sowieso kauft.
+
+Bei mir läuft es schon:
+Meine Amazon-Bestellungen bringen mir zusätzlich Rewards.
+Ohne dass ich etwas tun muss.
+
+Soll ich Dir kurz erzählen, wie das geht?
+```
+
+Erstnachricht (Wallet-Besitzer ohne VOW-Bezug):
+
+```
+Hi [Vorname]
+ich hoffe, Du hattest einen schönen ersten Advent 🕯️
+
+Nach den letzten Jahren bin ich bei allem Neuen vorsichtig geworden.
+Du bestimmt auch.
+
+Eins nutze ich inzwischen selbst: Vow.id.
+Das erste Projekt im VOW ecosystem, das für alle Menschen funktioniert.
+Kein Paket. Kein Invest. Kein Team-Aufbau nötig.
+
+Bei mir läuft es schon:
+Meine Amazon-Bestellungen bringen mir zusätzlich Rewards.
+Ohne dass ich etwas tun muss.
+Gerade jetzt vor Weihnachten passt das.
+
+Soll ich Dir kurz erzählen, wie das geht?
+```
+
+Antwort auf „Ja“:
+
+```
+Schön 🙂 Ganz kurz:
+
+1. Du meldest Dich mit Deiner Wallet bei Vow.id an.
+   Kostet nur ein paar Cent BNB.
+2. Du bekommst eine eigene Adresse: name@vow.id
+3. Die trägst Du z. B. bei Amazon als E-Mail ein.
+   Ab dann wird jeder Einkauf erfasst, und Du bekommst Rewards dafür.
+
+Ehrlich gesagt:
+Die Rewards werden im Moment gesammelt.
+Einlösen geht noch nicht.
+Dafür kostet es Dich auch nichts außer der Anmeldung.
+
+Hier ist meine Anleitung, Schritt für Schritt:
+https://claude.ai/artifact/Upk3Ss3EjvSHM7x6WyFwnG
+
+Wichtig:
+Öffne Vow.id beim ersten Mal über den Knopf „Vow.id mit Einladung öffnen“ in der Anleitung.
+Sonst wirst Du einem Fremden zugeordnet, und das lässt sich nicht mehr ändern.
+
+Wenn Du magst, machen wir die Anmeldung zusammen am Telefon.
+Dauert etwa 10 Minuten.
+```
+
 ## Antworten auf die häufigsten Rückfragen
 
 **„Wie geht's jetzt weiter?"**
