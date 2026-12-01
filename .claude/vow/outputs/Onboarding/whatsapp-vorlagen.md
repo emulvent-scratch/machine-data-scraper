@@ -125,6 +125,19 @@ Wenn Du magst, machen wir die Anmeldung zusammen am Telefon.
 Dauert etwa 10 Minuten.
 ```
 
+
+Antwort auf „Nein“:
+
+```
+Hi [Vorname]
+alles gut, danke für Deine ehrliche Antwort 🙏
+
+Ich frag nicht mehr nach.
+Falls Du später mal neugierig wirst, sag einfach Bescheid.
+
+Ich wünsch Dir eine schöne Adventszeit 🕯️
+```
+
 ## Antworten auf die häufigsten Rückfragen
 
 **„Wie geht's jetzt weiter?"**
