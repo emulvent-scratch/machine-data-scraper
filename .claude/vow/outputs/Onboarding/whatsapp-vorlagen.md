@@ -85,6 +85,19 @@ Gerade jetzt vor Weihnachten passt das.
 Soll ich Dir kurz erzählen, wie das geht?
 ```
 
+Nachfassen nach 4 Tagen ohne Antwort (einmal, um Nikolaus):
+
+```
+Hi [Vorname]
+schönen Nikolaus 🎅
+
+Ich hak nur kurz nach wegen Vow.id.
+Falls Du noch Weihnachtsgeschenke bei Amazon bestellst: Genau dafür ist es gedacht.
+
+Ein kurzes Ja oder Nein reicht.
+Bei Nein bin ich Dir nicht böse und frag auch nicht mehr nach 🙂
+```
+
 Antwort auf „Ja“:
 
 ```
