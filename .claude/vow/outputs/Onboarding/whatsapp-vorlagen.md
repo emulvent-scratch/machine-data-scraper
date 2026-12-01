@@ -138,6 +138,21 @@ Falls Du später mal neugierig wirst, sag einfach Bescheid.
 Ich wünsch Dir eine schöne Adventszeit 🕯️
 ```
 
+Antwort auf „Nein“ mit Ärger oder Verlust (z. B. „so viel Geld durch VOW verloren“):
+
+```
+Hi [Vorname]
+verstehe ich voll und ganz.
+Wenn man so viel Geld verloren hat, will man damit nichts mehr zu tun haben. Das ist völlig nachvollziehbar.
+
+Danke, dass Du so offen bist.
+Ich frag nicht mehr nach.
+
+Ich wünsch Dir trotzdem eine schöne Adventszeit 🕯️
+```
+
+Nicht widersprechen, VOW nicht verteidigen, kein „falls Du neugierig wirst“.
+
 ## Antworten auf die häufigsten Rückfragen
 
 **„Wie geht's jetzt weiter?"**
