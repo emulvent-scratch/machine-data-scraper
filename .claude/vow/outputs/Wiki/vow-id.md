@@ -74,7 +74,7 @@ Alle Prozentsätze sind Höchstwerte und keine Garantie. Pro Kauf gilt ein Cap v
    - Begünstigter, dessen Referrer und der Proposer dürfen nicht mitstimmen.
 3. **Verifier-Belohnung:** Bei Genehmigung bekommen drei Verifier aus der Warteschlange je 0,33 MR.
 4. **Challenges:** Wer challengt, hinterlegt VOW im Wert von 10 US$. Nach 3 Challenges prüfen die drei anderen Proposer den Fall. Mindestens 2 von 3 müssen die Challenge bestätigen. Das Ergebnis regelt nur die Einsätze; die ursprüngliche Abstimmung wird dadurch nicht umgekehrt.
-5. **Einlösung („Exercise“):** Genehmigte MR können **innerhalb von 60 Tagen** eingelöst werden. Danach verfallen sie.
+5. **Einlösung („Exercise“):** Genehmigte MR können **innerhalb von 60 Tagen ab Genehmigung** eingelöst werden. Danach verfallen sie. Die Frist beginnt erst mit der Genehmigung; solange MR auf „Pending“ stehen, läuft sie nicht (Bestätigung aus der Community, 2.12.2026).
    - 1 MR plus ein VOW-Beitrag im Wert von 50 % des Marktwerts von v$1 ergibt 1 **v$** (Voucher Dollar).
    - Der Marktwert kommt aus dem Chainlink-Preisfeed.
    - Vom eingezahlten VOW werden 20 % verbrannt, 80 % gehen an die Contract-Treasury.
